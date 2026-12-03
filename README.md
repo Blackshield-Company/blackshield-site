@@ -9,4 +9,4 @@ and bone `#D8D3C8`. The mascot is the Blackshield knight, five pixel states draw
 32x28 frames (`assets/img/knight/`), animated with CSS steps in `style.css` and
 driven by `assets/knight.js`. Under reduced motion every state holds its first frame.
 
-Contact: blackshield@mail.grokbot.com
+Contact: carter@blackshield.studio
